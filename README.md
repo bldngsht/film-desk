@@ -24,7 +24,7 @@ Unpack the zip and open a terminal in the folder `film-desk-0.1.0`. Each line st
 ```
 node film-desk/desk.mjs film-desk/sample
 node film-desk/desk.mjs film-desk-timeline/sample/film.mp4
-node film-desk-timeline/timeline.mjs film-desk-timeline/sample/harbour.sequence.json
+node film-desk-timeline/timeline.mjs film-desk-timeline/sample/harbor.sequence.json
 ```
 
 1. A sample film drawn by a program: drag its blocks and sliders, edit its lines, lock what must stay.
